@@ -1,0 +1,1150 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吉利影院_吉利影院电视剧免费观看_吉利影院官方视频平台</title>
+<meta name="description" content="吉利影院官方网站，提供电视剧免费观看与高清正版影视内容，汇聚企业原创精品与社区创作者，打造值得信赖的视频内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23223a55'/%3E%3Cpath d='M24 18l24 14-24 14z' fill='%23f5c26b'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f4f7fb;
+  --ink:#16202e;
+  --ink-soft:#4a5a6f;
+  --line:#dbe4ef;
+  --blue:#2b5c8a;
+  --blue-deep:#1b3e60;
+  --blue-soft:#e3edf8;
+  --gold:#d99b2b;
+  --gold-soft:#fdf3de;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(27,62,96,.08);
+  --anchor:132px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;}
+p{margin:0 0 .9em;}
+ul{margin:0;padding:0;list-style:none;}
+.wrap{width:min(1180px,calc(100% - 40px));margin:0 auto;}
+section[id]{scroll-margin-top:var(--anchor);}
+
+/* ===== 吸顶：公告 + 页头 ===== */
+.sticky-shell{position:sticky;top:0;z-index:60;}
+.notice-bar{
+  background:linear-gradient(90deg,var(--blue-deep),var(--blue));
+  color:#eaf2fb;
+  font-size:13.5px;
+  letter-spacing:.2px;
+}
+.notice-bar .wrap{
+  display:flex;align-items:center;gap:12px;
+  padding:8px 0;min-height:38px;
+}
+.notice-tag{
+  flex:0 0 auto;
+  background:var(--gold);color:#33240a;
+  border-radius:6px;padding:1px 8px;font-weight:700;font-size:12px;
+}
+.notice-text{flex:1 1 auto;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
+.notice-text b{color:#ffd98a;font-weight:600;}
+.notice-link{flex:0 0 auto;color:#ffd98a;font-size:13px;border-bottom:1px solid rgba(255,217,138,.5);}
+.site-header{
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 4px 18px rgba(27,62,96,.05);
+}
+.head-row{display:flex;align-items:center;gap:20px;padding:12px 0;}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto;}
+.brand-mark{
+  width:40px;height:40px;border-radius:11px;
+  background:linear-gradient(140deg,var(--blue-deep),var(--blue));
+  display:grid;place-items:center;
+}
+.brand-mark svg{width:20px;height:20px;}
+.brand-text b{display:block;font-size:18px;letter-spacing:1px;line-height:1.2;}
+.brand-text span{font-size:11.5px;color:var(--ink-soft);letter-spacing:1.5px;}
+.nav{display:flex;gap:2px;margin-left:6px;flex:1 1 auto;flex-wrap:wrap;}
+.nav a{
+  padding:7px 12px;border-radius:9px;font-size:14.5px;color:var(--ink-soft);
+  transition:background .18s,color .18s;
+}
+.nav a:hover{background:var(--blue-soft);color:var(--blue-deep);}
+.search-box{
+  display:flex;align-items:center;gap:6px;flex:0 0 240px;
+  background:var(--bg);border:1px solid var(--line);border-radius:11px;padding:4px 4px 4px 12px;
+}
+.search-box input{
+  border:0;background:transparent;outline:none;font-size:14px;flex:1 1 auto;min-width:0;color:var(--ink);
+}
+.search-box button{
+  border:0;border-radius:8px;background:var(--blue);color:#fff;font-size:13px;padding:6px 12px;
+}
+.search-hint{
+  font-size:12.5px;color:var(--blue);padding:0 0 8px;display:none;
+}
+.search-hint.show{display:block;}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:40px;height:38px;font-size:18px;color:var(--blue-deep);
+}
+
+/* ===== 首屏 ===== */
+.hero{padding:46px 0 30px;}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;}
+.hero-copy .eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;font-weight:700;letter-spacing:1.5px;color:var(--blue);
+  background:var(--blue-soft);border-radius:999px;padding:5px 14px;margin-bottom:16px;
+}
+.hero-copy h1{
+  font-size:clamp(28px,3.7vw,44px);
+  letter-spacing:.5px;color:var(--blue-deep);line-height:1.25;
+}
+.hero-copy h1 em{font-style:normal;color:var(--gold);}
+.hero-lead{
+  font-size:15.5px;color:var(--ink-soft);margin-top:14px;max-width:46ch;
+}
+.hero-intro{
+  font-size:14.5px;color:var(--ink-soft);
+  margin-top:8px;padding-left:14px;border-left:3px solid var(--gold);
+}
+.hero-stats{display:flex;gap:14px;margin:22px 0 22px;flex-wrap:wrap;}
+.stat{
+  flex:1 1 100px;background:var(--card);border:1px solid var(--line);border-radius:13px;
+  padding:12px 14px;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:21px;color:var(--blue-deep);line-height:1.2;}
+.stat span{font-size:12.5px;color:var(--ink-soft);}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border-radius:11px;
+  padding:11px 22px;font-size:14.5px;font-weight:600;border:1px solid transparent;
+  transition:transform .16s,box-shadow .16s,background .16s;
+}
+.btn:hover{transform:translateY(-2px);}
+.btn-primary{background:var(--blue-deep);color:#fff;box-shadow:0 10px 22px rgba(27,62,96,.2);}
+.btn-ghost{background:#fff;color:var(--blue-deep);border-color:var(--line);}
+.hero-visual{position:relative;}
+.hero-visual img{border-radius:20px;box-shadow:0 20px 44px rgba(27,62,96,.18);}
+.hero-badge{
+  position:absolute;left:-14px;bottom:18px;background:var(--card);
+  border:1px solid var(--line);border-radius:14px;padding:10px 16px;
+  box-shadow:var(--shadow);font-size:13px;color:var(--ink-soft);
+}
+.hero-badge b{display:block;color:var(--blue-deep);font-size:15px;}
+
+/* ===== 通用区块 ===== */
+.section{padding:44px 0;}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:24px;flex-wrap:wrap;}
+.section-head h2{font-size:clamp(21px,2.4vw,27px);color:var(--blue-deep);letter-spacing:.4px;}
+.section-head h2 small{
+  display:block;font-size:12.5px;font-weight:600;color:var(--gold);letter-spacing:2px;margin-bottom:4px;
+}
+.section-head .more{font-size:13.5px;color:var(--blue);border-bottom:1px solid var(--blue);padding-bottom:2px;}
+.section-desc{font-size:14px;color:var(--ink-soft);max-width:62ch;margin-top:6px;}
+
+/* 视频：一大配文字列表 */
+.feature-video{display:grid;grid-template-columns:1.05fr 1fr;gap:28px;align-items:start;}
+.big-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.big-card .cover{position:relative;}
+.big-card .cover img{width:100%;aspect-ratio:16/9;object-fit:cover;}
+.play-tag{
+  position:absolute;left:12px;bottom:12px;
+  background:rgba(22,32,46,.78);color:#fff;font-size:12px;
+  padding:4px 10px;border-radius:999px;display:flex;align-items:center;gap:6px;
+}
+.big-card .body{padding:18px 20px 20px;}
+.big-card h3{font-size:18.5px;color:var(--blue-deep);margin-bottom:8px;}
+.meta-line{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:12.5px;color:var(--ink-soft);margin:10px 0;}
+.tags{display:flex;flex-wrap:wrap;gap:7px;}
+.tag{
+  font-size:12px;background:var(--blue-soft);color:var(--blue);
+  border-radius:999px;padding:2px 10px;border:0;
+}
+.tag.gold{background:var(--gold-soft);color:#8a5f10;}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:9px;
+  font-size:12.5px;color:var(--ink-soft);padding:5px 11px;
+  display:inline-flex;align-items:center;gap:6px;transition:background .16s,color .16s;
+}
+.act:hover{background:var(--blue-soft);color:var(--blue-deep);}
+.act.on{background:var(--blue-deep);color:#fff;border-color:var(--blue-deep);}
+.act.heart.on{background:#c9415a;border-color:#c9415a;color:#fff;}
+.video-list li{
+  display:grid;grid-template-columns:44px 1fr;gap:14px;
+  padding:14px 0;border-bottom:1px dashed var(--line);
+}
+.video-list li:last-child{border-bottom:0;}
+.v-num{
+  width:40px;height:40px;border-radius:11px;display:grid;place-items:center;
+  background:var(--blue-soft);color:var(--blue-deep);font-weight:700;font-size:15px;
+}
+.video-list h4{font-size:15.5px;color:var(--blue-deep);margin-bottom:4px;}
+.video-list p{font-size:13.5px;color:var(--ink-soft);margin:0 0 6px;}
+
+/* 关键词解析 */
+.analysis{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.analysis-grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:36px;}
+.prose h3{font-size:16.5px;color:var(--blue-deep);margin:22px 0 8px;}
+.prose p{font-size:14.5px;color:var(--ink-soft);}
+.aside-card{
+  background:var(--gold-soft);border:1px solid #f0dcb2;border-radius:var(--radius);
+  padding:20px 22px;position:sticky;top:var(--anchor);
+}
+.aside-card h3{font-size:16px;color:#7d5711;margin-bottom:10px;}
+.aside-card ul li{
+  font-size:13.5px;color:#6b5330;padding:7px 0;border-bottom:1px dashed #e7cf9f;
+}
+.aside-card ul li:last-child{border-bottom:0;}
+
+/* 专题 */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
+.topic{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px;
+  transition:transform .18s,box-shadow .18s;
+}
+.topic:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(27,62,96,.13);}
+.topic .status{font-size:12px;color:var(--gold);font-weight:700;letter-spacing:1px;}
+.topic h3{font-size:16.5px;color:var(--blue-deep);}
+.topic p{font-size:13.5px;color:var(--ink-soft);margin:0;}
+.topic ul li{font-size:13px;color:var(--ink-soft);padding:5px 0 5px 14px;position:relative;}
+.topic ul li::before{content:"";position:absolute;left:0;top:13px;width:5px;height:5px;border-radius:50%;background:var(--blue);}
+
+/* 作者：双列简介 */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}
+.author{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;display:grid;grid-template-columns:56px 1fr;gap:14px;box-shadow:var(--shadow);
+}
+.avatar{
+  width:56px;height:56px;border-radius:50%;display:grid;place-items:center;
+  font-size:20px;font-weight:700;color:#fff;
+}
+.author h3{font-size:16px;color:var(--blue-deep);}
+.author .field{font-size:12.5px;color:var(--gold);font-weight:600;margin-bottom:4px;}
+.author p{font-size:13.3px;color:var(--ink-soft);margin:6px 0;}
+.author .nums{font-size:12.5px;color:var(--ink-soft);display:flex;gap:14px;flex-wrap:wrap;}
+.author-btn{
+  border:0;background:var(--blue-soft);color:var(--blue-deep);border-radius:8px;
+  font-size:12.5px;padding:4px 10px;margin-top:8px;
+}
+
+/* 图文索引 */
+.index-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}
+.index-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:grid;grid-template-columns:150px 1fr;box-shadow:var(--shadow);
+}
+.index-item img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;}
+.index-item .txt{padding:16px 18px;}
+.index-item h3{font-size:15.5px;color:var(--blue-deep);margin-bottom:6px;}
+.index-item p{font-size:13px;color:var(--ink-soft);margin:0;}
+
+/* 评价：双列短评 */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+.comment{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);
+  border-radius:12px;padding:16px 18px;
+}
+.comment .who{display:flex;align-items:center;gap:10px;margin-bottom:8px;}
+.comment .who b{font-size:14px;color:var(--blue-deep);}
+.comment .who span{font-size:12px;color:var(--ink-soft);}
+.comment p{font-size:13.6px;color:var(--ink-soft);margin:0;}
+.mini-avatar{
+  width:32px;height:32px;border-radius:50%;display:grid;place-items:center;
+  font-size:13px;color:#fff;font-weight:700;flex:0 0 auto;
+}
+
+/* 企业动态 */
+.news-list li{
+  display:grid;grid-template-columns:96px 1fr;gap:16px;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px;margin-bottom:12px;
+}
+.news-list time{font-size:12.5px;color:var(--gold);font-weight:700;}
+.news-list h3{font-size:15px;color:var(--blue-deep);margin-bottom:3px;}
+.news-list p{font-size:13.3px;color:var(--ink-soft);margin:0;}
+
+/* 合作墙 */
+.partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;}
+.partner{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:16px;text-align:center;font-size:13.5px;color:var(--ink-soft);
+}
+.partner b{display:block;color:var(--blue-deep);font-size:14.5px;margin-bottom:3px;}
+
+/* FAQ */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px;margin-bottom:10px;
+}
+.faq summary{
+  cursor:pointer;font-size:14.5px;font-weight:600;color:var(--blue-deep);
+  list-style:none;display:flex;justify-content:space-between;gap:12px;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";color:var(--gold);font-weight:700;}
+.faq details[open] summary::after{content:"–";}
+.faq p{font-size:13.5px;color:var(--ink-soft);margin:10px 0 0;}
+
+/* 投稿 */
+.cta-band{
+  background:linear-gradient(120deg,var(--blue-deep),var(--blue));
+  color:#eef5fd;border-radius:20px;padding:38px 34px;
+  display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;
+}
+.cta-band h2{font-size:23px;color:#fff;}
+.cta-band p{font-size:14px;color:#c9dcf0;margin:6px 0 0;max-width:52ch;}
+.cta-band .btn-light{background:#fff;color:var(--blue-deep);}
+
+/* 页脚 */
+.site-footer{background:#12263b;color:#b9cbe0;margin-top:50px;padding:44px 0 0;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;}
+.site-footer h3{font-size:14.5px;color:#fff;margin-bottom:12px;letter-spacing:.5px;}
+.site-footer p{font-size:13px;color:#93aac3;margin:0 0 8px;}
+.site-footer li{font-size:13px;color:#93aac3;padding:4px 0;}
+.foot-brand b{font-size:17px;color:#fff;letter-spacing:1px;}
+.copy{
+  margin-top:34px;border-top:1px solid rgba(255,255,255,.1);
+  padding:16px 0 22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font-size:12.5px;color:#7f96af;
+}
+
+/* 浮动按钮 */
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--blue-deep);color:#fff;font-size:17px;
+  box-shadow:0 10px 22px rgba(27,62,96,.3);opacity:0;pointer-events:none;
+  transition:opacity .2s,transform .2s;transform:translateY(8px);z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+
+/* 弹窗 & Toast */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,28,42,.55);display:none;
+  align-items:center;justify-content:center;padding:20px;z-index:90;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;width:min(520px,100%);
+  padding:26px 26px 22px;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  animation:pop .2s ease-out;
+}
+@keyframes pop{from{transform:translateY(12px);opacity:.6;}to{transform:none;opacity:1;}}
+.modal h3{font-size:18px;color:var(--blue-deep);margin-bottom:6px;}
+.modal .sub{font-size:13px;color:var(--ink-soft);margin-bottom:14px;}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;
+  font-size:14px;font-family:inherit;outline:none;color:var(--ink);background:var(--bg);
+}
+.modal textarea{min-height:110px;resize:vertical;}
+.modal .modal-foot{display:flex;justify-content:flex-end;gap:10px;margin-top:16px;}
+.toast{
+  position:fixed;left:50%;bottom:38px;transform:translate(-50%,14px);
+  background:#16202e;color:#fff;font-size:13.5px;padding:10px 20px;border-radius:999px;
+  opacity:0;pointer-events:none;transition:opacity .22s,transform .22s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+@media (max-width:980px){
+  .hero-grid,.analysis-grid,.feature-video{grid-template-columns:1fr;}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .partners{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .search-box{flex:1 1 180px;}
+  .nav{display:none;order:5;flex-basis:100%;margin-left:0;padding-top:8px;border-top:1px solid var(--line);}
+  .nav.open{display:flex;}
+  .menu-toggle{display:block;}
+  .head-row{flex-wrap:wrap;}
+}
+@media (max-width:680px){
+  .topic-grid,.author-grid,.index-grid,.comment-grid{grid-template-columns:1fr;}
+  .index-item{grid-template-columns:1fr;}
+  .index-item img{aspect-ratio:16/9;}
+  .news-list li{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero{padding-top:30px;}
+  .section{padding:34px 0;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell">
+  <div class="notice-bar">
+    <div class="wrap">
+      <span class="notice-tag">更新</span>
+      <span class="notice-text">《长风渡口》第 18 集高清正版上线 · <b>「城市切片」第二季</b>创作者招募开放报名 · 吉利影院电视剧免费观看专区新增 42 部精品剧集</span>
+      <a class="notice-link" href="#news">查看全部</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <div class="head-row">
+        <a class="brand" href="#top" aria-label="吉利影院官方网站首页">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M6 4l14 8-14 8z" fill="#f5c26b"/></svg>
+          </span>
+          <span class="brand-text"><b>吉利影院</b><span>视频品牌官网</span></span>
+        </a>
+        <nav class="nav" id="mainNav" aria-label="主导航">
+          <a href="#feature">精选剧集</a>
+          <a href="#analysis">频道解析</a>
+          <a href="#topics">专题企划</a>
+          <a href="#authors">创作者</a>
+          <a href="#reviews">用户评价</a>
+          <a href="#faq">帮助中心</a>
+        </nav>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索剧集、创作者或专题" aria-label="站内搜索">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+      </div>
+      <div class="search-hint" id="searchHint"></div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">官方网站 · 品牌直达</span>
+        <h1>吉利影院 电视剧免费观看高清正版视频平台</h1>
+        <p class="hero-lead">一家持续运营的原创视频品牌，为观众提供电视剧免费观看与高清正版内容，也为创作者与企业搭建值得信赖的内容生态。</p>
+        <p class="hero-intro">作为深耕影视垂直领域的企业官网，吉利影院以品质为核心，以社区为根基，把精品剧集、创作者故事与真实用户口碑放在同一个平台上，让每一次观看都成为一次有温度的陪伴。</p>
+        <div class="hero-stats">
+          <div class="stat"><b>3,860+</b><span>高清正版剧集</span></div>
+          <div class="stat"><b>2,140 位</b><span>入驻创作者</span></div>
+          <div class="stat"><b>1,860 万</b><span>月均观看人次</span></div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#feature">立即观看精选剧集</a>
+          <a class="btn btn-ghost" href="#topics">浏览专题企划</a>
+          <a class="btn btn-ghost" href="#cta" data-open="submit">创作者投稿</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 440'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231b3e60'/%3E%3Cstop offset='1' stop-color='%232b5c8a'/%3E%3C/linearGradient%3E%3ClinearGradient id='g2' x1='0' y1='1' x2='0' y2='0'%3E%3Cstop offset='0' stop-color='%23f5c26b'/%3E%3Cstop offset='1' stop-color='%23ffe0a3'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='440' fill='url(%23g1)'/%3E%3Ccircle cx='520' cy='82' r='46' fill='url(%23g2)' opacity='.9'/%3E%3Crect x='54' y='244' width='532' height='12' rx='6' fill='%23e9f2fb' opacity='.18'/%3E%3Crect x='54' y='276' width='392' height='10' rx='5' fill='%23e9f2fb' opacity='.14'/%3E%3Crect x='54' y='300' width='470' height='10' rx='5' fill='%23e9f2fb' opacity='.12'/%3E%3Cpath d='M54 190h210l-40 120H54z' fill='%23e9f2fb' opacity='.1'/%3E%3Ccircle cx='268' cy='130' r='58' fill='%23ffffff' opacity='.14'/%3E%3Cpath d='M252 102l40 28-40 28z' fill='%23f5c26b'/%3E%3Crect x='54' y='356' width='150' height='8' rx='4' fill='%23f5c26b' opacity='.85'/%3E%3Crect x='214' y='356' width='72' height='8' rx='4' fill='%23e9f2fb' opacity='.3'/%3E%3Ccircle cx='466' cy='300' r='7' fill='%23f5c26b'/%3E%3Ccircle cx='500' cy='300' r='7' fill='%23e9f2fb' opacity='.4'/%3E%3Ccircle cx='534' cy='300' r='7' fill='%23e9f2fb' opacity='.4'/%3E%3C/svg%3E" width="640" height="440" alt="吉利影院电视剧免费观看首屏主视觉：深蓝夜幕下的播放场景与金色光源">
+        <div class="hero-badge"><b>本周口碑 9.3</b>官网独家高清修复专区</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选内容：一大配文字列表 -->
+  <section class="section" id="feature">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2><small>FEATURED · 精选</small>吉利影院精选剧集：值得反复观看的精品内容</h2>
+          <p class="section-desc">聚焦电视剧免费观看的高品质入口，本站以原创与正版片源为根基，每周更新重点剧集，配合作者访谈与幕后记录，让好内容被更多人看见。</p>
+        </div>
+        <a class="more" href="#topics">查看更多专题</a>
+      </div>
+
+      <div class="feature-video">
+        <article class="big-card">
+          <div class="cover">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='g3' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2324496b'/%3E%3Cstop offset='1' stop-color='%235d84a8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='url(%23g3)'/%3E%3Crect y='238' width='640' height='122' fill='%23162f47' opacity='.75'/%3E%3Ccircle cx='96' cy='96' r='30' fill='%23f5c26b'/%3E%3Cpath d='M0 238l96-52 84 36 92-58 84 44 96-40 88 42 100-34v160H0z' fill='%231f3c56' opacity='.8'/%3E%3Crect x='32' y='268' width='176' height='10' rx='5' fill='%23eaf2fb' opacity='.5'/%3E%3Crect x='32' y='292' width='118' height='8' rx='4' fill='%23eaf2fb' opacity='.3'/%3E%3Crect x='452' y='272' width='156' height='30' rx='15' fill='%23f5c26b' opacity='.9'/%3E%3Cpath d='M488 281l16 9-16 9z' fill='%23162f47'/%3E%3Crect x='510' y='284' width='78' height='7' rx='3.5' fill='%23162f47' opacity='.65'/%3E%3C/svg%3E" width="640" height="360" alt="吉利影院精选剧集长风渡口高清封面：夜色渡口与金色夕阳">
+            <span class="play-tag">▶ 高清 · 更新至 18 集</span>
+          </div>
+          <div class="body">
+            <h3>《长风渡口》· 一部关于归乡与守望的长篇剧集</h3>
+            <p style="font-size:13.8px;color:var(--ink-soft);margin:0;">以南方水乡渡口为背景，讲述三代摆渡人在二十年间的去留选择。吉利影院官网同步更新高清正版片源，并提供导演访谈与幕后花絮，是本站电视剧免费观看专区本周重点推荐。</p>
+            <div class="meta-line">
+              <span>导演 · 沈砚舟</span><span>播放 186.4 万</span><span>收藏 9.2 万</span><span>口碑 9.3</span>
+            </div>
+            <div class="tags">
+              <button class="tag" type="button">剧情长剧</button>
+              <button class="tag gold" type="button">原创正版</button>
+              <button class="tag" type="button">城市探索</button>
+            </div>
+            <div class="actions">
+              <button class="act" type="button" data-like aria-pressed="false">♥ 点赞 <span data-count="18426">18,426</span></button>
+              <button class="act heart" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="act" type="button" data-copy="长风渡口">复制链接</button>
+              <button class="act" type="button" data-share>分享</button>
+              <button class="act" type="button" data-open="comment">评论</button>
+            </div>
+          </div>
+        </article>
+
+        <ul class="video-list">
+          <li>
+            <span class="v-num">01</span>
+            <div>
+              <h4>《晚班地铁》· 都市职场观察短剧</h4>
+              <p>六集短剧，跟拍三位夜班工作者的通勤与日常，用克制镜头记录城市的另一面。</p>
+              <div class="meta-line"><span>作者 城市切片组</span><span>播放 96.8 万</span><span>口碑 9.0</span></div>
+              <div class="actions"><button class="act" type="button" data-like>♥ 点赞 <span data-count="7240">7,240</span></button><button class="act heart" type="button" data-fav>☆ 收藏</button></div>
+            </div>
+          </li>
+          <li>
+            <span class="v-num">02</span>
+            <div>
+              <h4>《小馆春秋》· 美食与人物访谈纪录</h4>
+              <p>走进十二家街边小馆，主厨讲述一道招牌菜背后的家庭记忆，画面温暖真实。</p>
+              <div class="meta-line"><span>作者 陈岭</span><span>播放 78.2 万</span><span>口碑 9.1</span></div>
+              <div class="actions"><button class="act" type="button" data-like>♥ 点赞 <span data-count="6180">6,180</span></button><button class="act heart" type="button" data-fav>☆ 收藏</button></div>
+            </div>
+          </li>
+          <li>
+            <span class="v-num">03</span>
+            <div>
+              <h4>《旧胶片里的夏天》· 复古影像随笔</h4>
+              <p>用十六毫米胶片质感还原九十年代夏天，配以创作者自述，影像治愈而安静。</p>
+              <div class="meta-line"><span>作者 苏禾</span><span>播放 64.5 万</span><span>口碑 9.2</span></div>
+              <div class="actions"><button class="act" type="button" data-like>♥ 点赞 <span data-count="5320">5,320</span></button><button class="act heart" type="button" data-fav>☆ 收藏</button></div>
+            </div>
+          </li>
+          <li>
+            <span class="v-num">04</span>
+            <div>
+              <h4>《一集看懂镜头语言》· 教程干货</h4>
+              <p>从景别到运镜，十分钟讲清剧集拍摄的基础语法，适合新入行的创作者。</p>
+              <div class="meta-line"><span>作者 郑一鸣</span><span>播放 52.1 万</span><span>口碑 8.9</span></div>
+              <div class="actions"><button class="act" type="button" data-like>♥ 点赞 <span data-count="4460">4,460</span></button><button class="act heart" type="button" data-fav>☆ 收藏</button></div>
+            </div>
+          </li>
+          <li>
+            <span class="v-num">05</span>
+            <div>
+              <h4>《山里来信》· 户外纪录短片</h4>
+              <p>跟随护林员走完一次巡山线路，记录四季更迭中的山林与人的关系。</p>
+              <div class="meta-line"><span>作者 林野</span><span>播放 41.7 万</span><span>口碑 8.8</span></div>
+              <div class="actions"><button class="act" type="button" data-like>♥ 点赞 <span data-count="3390">3,390</span></button><button class="act heart" type="button" data-fav>☆ 收藏</button></div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析 -->
+  <section class="section analysis" id="analysis">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2><small>INSIGHT · 深度解析</small>为什么越来越多观众在吉利影院找电视剧免费观看</h2>
+          <p class="section-desc">从一个搜索词出发，理解一个视频品牌的定位与选择。</p>
+        </div>
+      </div>
+      <div class="analysis-grid">
+        <div class="prose">
+          <h3>一、关键词背后是真实的观看需求</h3>
+          <p>“吉利影院电视剧免费观看”这个搜索词，表面是一句简单的请求，背后其实是三件事：观众希望找到稳定的入口、希望剧集是正版高清的、希望观看过程不被打断。吉利影院作为企业官网，正是围绕这三点做长期建设。我们不追求把片库堆得越大越好，而是逐年扩充精品剧集的比重，把电视剧免费观看专区做成一个可以放心点进去的频道，让“找剧”这件事变得简单而确定。</p>
+          <p>在实际运营中，我们把入口分成三层：首屏的精选推荐面向大多数观众，热门榜单面向想快速下决定的人，专题企划则面向愿意慢慢挑选、想了解幕后与背景的观众。三层入口共用同一套片源与标准，避免出现“推荐位很好、点进去很空”的落差，这也是官网区别于零散聚合页的地方。</p>
+          <h3>二、正版与高清是底线，不是卖点</h3>
+          <p>在电视剧免费观看这一场景里，最容易被忽视的是画质与音轨的一致性。吉利影院的片源管理遵循统一规范：每个剧集上线前均完成画面校验、字幕校对与音轨匹配，尽量保证同一部剧在各个终端上的观看体验一致。我们更愿意把“正版高清”当作基础设施而不是宣传口号，因为观众真正需要的不是一句承诺，而是一次次打开之后都能顺利看完。</p>
+          <p>同时，官网保留了完整的版权信息与内容来源标注，观众可以在剧集详情页看到出品方、播出信息与更新节奏。这种透明对创作者与观众都是善意：原创内容被认真对待，观众也更容易形成稳定的观看预期。</p>
+          <h3>三、内容生态需要创作者与社区共同生长</h3>
+          <p>只看剧集，网站会变得单薄。吉利影院持续邀请创作者入驻，把评论、解析、幕后纪录、拍摄教学等内容与剧集并列呈现。观众看完一集剧，可以顺手点开导演访谈或摄影师的镜头笔记，理解一场戏是怎么被拍出来的。这样的安排让“电视剧免费观看”不再只是一次消耗，而变成一次可以延伸的体验。</p>
+          <p>社区层面，我们坚持真实评价优先，不做水军式刷分。每一条用户短评都要经过基础审核，长评则鼓励具体到剧集情节与表演细节。正是因为这种坚持，站内的口碑数据才逐渐被观众当作筛选依据。平台希望成为用户首选的影视入口之一，而这件事只能靠一部剧一部剧地积累，没有捷径。</p>
+          <h3>四、官网承担的是长期陪伴的角色</h3>
+          <p>影视内容的生命周期往往不长，但一个品牌与观众之间的信任可以很长。吉利影院把企业动态、更新日志、创作者招募与专题企划都放在官网上，是希望观众知道这里有人在持续运营、有人在为片源质量负责。我们也鼓励观众通过投稿入口参与进来，把自己的城市故事、行业观察、生活记录交给创作者团队，让社区真正拥有能被看见的出口。</p>
+          <p>从这个角度看，那句搜索词更像是一份信任的起点。观众搜索“吉利影院电视剧免费观看”，我们回应的不只是一个播放页面，而是一整套稳定的内容供给、清晰的版权说明与可参与的社区机制。这是我们理解的行业领先，也是官网愿意长期做下去的事。</p>
+        </div>
+        <aside class="aside-card">
+          <h3>频道速览</h3>
+          <ul>
+            <li>电视剧免费观看 · 每周三、周六更新</li>
+            <li>高清正版专区 · 全片源画面校验</li>
+            <li>专题企划 · 每月一档深度主题</li>
+            <li>创作者招募 · 长期开放投稿通道</li>
+            <li>用户口碑 · 真实评价优先展示</li>
+            <li>企业动态 · 官网同步发布</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题企划 -->
+  <section class="section" id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2><small>PROGRAMS · 专题企划</small>吉利影院专题企划：围绕一个主题看完整组内容</h2>
+          <p class="section-desc">每个专题由编辑组与创作者共同策划，包含剧集、纪录、访谈与幕后，形成可连续观看的内容组合。</p>
+        </div>
+        <a class="more" href="#authors">认识创作者</a>
+      </div>
+      <div class="topic-grid">
+        <article class="topic">
+          <span class="status">更新中 · 已上线 12 期</span>
+          <h3>城市切片：十二个夜班故事</h3>
+          <p>把镜头对准夜班工作者，用短剧与纪录交替呈现城市在深夜里的真实呼吸。</p>
+          <ul>
+            <li>《晚班地铁》第 6 集：末班车之后</li>
+            <li>纪录短片《凌晨四点的面包房》</li>
+            <li>创作者对谈：如何拍好一段夜戏</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="status">已完结 · 共 9 期</span>
+          <h3>一桌家常：美食与人的记忆</h3>
+          <p>跟随主厨走进街边小馆，从一道招牌菜聊到家庭、迁徙与地方口味的变化。</p>
+          <ul>
+            <li>《小馆春秋》第三集：一碗汤的来处</li>
+            <li>实用教程：家庭拍摄美食的布光方法</li>
+            <li>专题短片《菜市场清晨》</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="status">报名开放 · 第二季</span>
+          <h3>旧物新生：复古影像计划</h3>
+          <p>鼓励创作者用胶片感影像记录旧物与旧街区，官网提供展映位与创作指导。</p>
+          <ul>
+            <li>《旧胶片里的夏天》创作手记</li>
+            <li>投稿作品《一台缝纫机的四十年》</li>
+            <li>复古影调调色思路分享</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者矩阵 -->
+  <section class="section" id="authors">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2><small>CREATORS · 创作者</small>吉利影院创作者矩阵：长期主义的原创力量</h2>
+          <p class="section-desc">六位长期合作的创作者，覆盖剧情、纪录、美食、教学与户外方向，他们的作品构成了官网内容生态的骨架。</p>
+        </div>
+      </div>
+      <div class="author-grid">
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#2b5c8a,#1b3e60);">沈</div>
+          <div>
+            <h3>沈砚舟</h3>
+            <div class="field">剧情长剧 · 导演</div>
+            <p>擅长以地域风物为背景的长篇叙事，作品节奏克制、画面讲究。代表作《长风渡口》，关注人在迁徙中的选择与守望，坚持全流程原创与正版发行。</p>
+            <div class="nums"><span>作品 34</span><span>粉丝 28.6 万</span></div>
+            <button class="author-btn" type="button" data-open="author" data-name="沈砚舟">查看档案</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#d99b2b,#8a5f10);">城</div>
+          <div>
+            <h3>城市切片组</h3>
+            <div class="field">纪录短片 · 团队创作</div>
+            <p>由四位年轻纪录片作者组成，专注城市日常与职业观察。习惯用长镜头和自然环境声，作品真实、温暖，在站内拥有稳定口碑与社区讨论度。</p>
+            <div class="nums"><span>作品 61</span><span>粉丝 41.2 万</span></div>
+            <button class="author-btn" type="button" data-open="author" data-name="城市切片组">查看档案</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#3f7d62,#23493a);">陈</div>
+          <div>
+            <h3>陈岭</h3>
+            <div class="field">美食纪录 · 主持</div>
+            <p>前餐饮从业者，转型做美食纪录与人物访谈。擅长用一道菜打开一个人的故事，镜头朴素但信息密度高，被观众称为“能闻到香味的画面”。</p>
+            <div class="nums"><span>作品 47</span><span>粉丝 33.8 万</span></div>
+            <button class="author-btn" type="button" data-open="author" data-name="陈岭">查看档案</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#8a5a7a,#5d3550);">苏</div>
+          <div>
+            <h3>苏禾</h3>
+            <div class="field">复古影像 · 独立创作</div>
+            <p>专注胶片质感影像与旧物记录，作品安静治愈。她坚持手写分镜与实地收音，认为慢下来的创作更能留住真实情绪，是站内文艺向内容的代表作者。</p>
+            <div class="nums"><span>作品 29</span><span>粉丝 22.4 万</span></div>
+            <button class="author-btn" type="button" data-open="author" data-name="苏禾">查看档案</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#4a6f9c,#2b4666);">郑</div>
+          <div>
+            <h3>郑一鸣</h3>
+            <div class="field">影视教学 · 剪辑指导</div>
+            <p>从业十年的剪辑指导，擅长把复杂技术拆成可执行步骤。他的教程覆盖景别、运镜、节奏与声音设计，是新创作者入门时最常被推荐的作者之一。</p>
+            <div class="nums"><span>作品 88</span><span>粉丝 56.1 万</span></div>
+            <button class="author-btn" type="button" data-open="author" data-name="郑一鸣">查看档案</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#6b8a4a,#3f5427);">林</div>
+          <div>
+            <h3>林野</h3>
+            <div class="field">户外纪录 · 摄影</div>
+            <p>常年行走在山野之间的摄影师，作品关注人与自然的关系。他习惯独自完成拍摄与剪辑，画面干净、气息开阔，为站内带来难得的户外视角。</p>
+            <div class="nums"><span>作品 39</span><span>粉丝 26.7 万</span></div>
+            <button class="author-btn" type="button" data-open="author" data-name="林野">查看档案</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图文索引 -->
+  <section class="section" id="index">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2><small>INDEX · 图文索引</small>内容索引：按用途快速找到想看的剧与文章</h2>
+          <p class="section-desc">把官网内容按用途归类，减少寻找成本，让电视剧免费观看与幕后阅读都能一步到达。</p>
+        </div>
+      </div>
+      <div class="index-grid">
+        <article class="index-item">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 225'%3E%3Crect width='300' height='225' fill='%23e8eef6'/%3E%3Crect x='26' y='30' width='248' height='150' rx='10' fill='%232b5c8a'/%3E%3Crect x='44' y='52' width='120' height='9' rx='4.5' fill='%23e9f2fb' opacity='.7'/%3E%3Crect x='44' y='74' width='86' height='7' rx='3.5' fill='%23e9f2fb' opacity='.45'/%3E%3Ccircle cx='220' cy='102' r='30' fill='%23f5c26b'/%3E%3Cpath d='M210 90l22 12-22 12z' fill='%232b5c8a'/%3E%3Crect x='44' y='132' width='180' height='7' rx='3.5' fill='%23e9f2fb' opacity='.3'/%3E%3Crect x='44' y='150' width='140' height='7' rx='3.5' fill='%23e9f2fb' opacity='.22'/%3E%3C/svg%3E" width="300" height="225" alt="吉利影院电视剧免费观看专区入口缩略图：蓝色剧集卡片与播放按钮">
+          <div class="txt">
+            <h3>电视剧免费观看专区</h3>
+            <p>集中展示高清正版剧集，按题材与更新节奏分类，适合想直接开看的观众。</p>
+          </div>
+        </article>
+        <article class="index-item">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 225'%3E%3Crect width='300' height='225' fill='%23f7f1e3'/%3E%3Ccircle cx='84' cy='82' r='40' fill='%23d99b2b' opacity='.85'/%3E%3Crect x='142' y='62' width='126' height='10' rx='5' fill='%238a5f10' opacity='.6'/%3E%3Crect x='142' y='86' width='96' height='8' rx='4' fill='%238a5f10' opacity='.4'/%3E%3Crect x='40' y='150' width='220' height='34' rx='8' fill='%23fff'/%3E%3Crect x='54' y='163' width='120' height='8' rx='4' fill='%238a5f10' opacity='.45'/%3E%3C/svg%3E" width="300" height="225" alt="吉利影院创作者访谈索引缩略图：金色圆形与米色版面">
+          <div class="txt">
+            <h3>创作者访谈索引</h3>
+            <p>导演、摄影与剪辑的深度对谈，理解一部剧是如何被完成的。</p>
+          </div>
+        </article>
+        <article class="index-item">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 225'%3E%3Crect width='300' height='225' fill='%23223a55'/%3E%3Cpath d='M30 170l60-70 44 48 40-58 66 80z' fill='%233f7d62' opacity='.85'/%3E%3Ccircle cx='238' cy='58' r='26' fill='%23f5c26b' opacity='.9'/%3E%3Crect x='30' y='36' width='90' height='8' rx='4' fill='%23e9f2fb' opacity='.4'/%3E%3C/svg%3E" width="300" height="225" alt="吉利影院户外纪录索引缩略图：山野剪影与落日">
+          <div class="txt">
+            <h3>户外与自然纪录索引</h3>
+            <p>山林、海岸与四季，适合在周末安静看完的一组影像。</p>
+          </div>
+        </article>
+        <article class="index-item">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 225'%3E%3Crect width='300' height='225' fill='%23efe7f0'/%3E%3Crect x='40' y='42' width='220' height='140' rx='12' fill='%23fff'/%3E%3Crect x='56' y='60' width='80' height='8' rx='4' fill='%238a5a7a' opacity='.7'/%3E%3Crect x='56' y='82' width='188' height='7' rx='3.5' fill='%238a5a7a' opacity='.35'/%3E%3Crect x='56' y='100' width='160' height='7' rx='3.5' fill='%238a5a7a' opacity='.3'/%3E%3Crect x='56' y='126' width='96' height='34' rx='8' fill='%23f3dbe8'/%3E%3C/svg%3E" width="300" height="225" alt="吉利影院实用教程索引缩略图：粉紫色教程版式">
+          <div class="txt">
+            <h3>实用教程与攻略索引</h3>
+            <p>从拍摄到剪辑的系统化内容，适合希望上手创作的观众。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户评价：双列短评 -->
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2><small>VOICES · 用户评价</small>真实口碑：观众眼中的吉利影院</h2>
+          <p class="section-desc">以下评价来自站内公开短评，长度与关注点各不相同，我们保留了原始语气。</p>
+        </div>
+      </div>
+      <div class="comment-grid">
+        <article class="comment">
+          <div class="who"><span class="mini-avatar" style="background:#2b5c8a;">林</span><b>林间有风</b><span>· 观看 3 年</span></div>
+          <p>从《长风渡口》第一集追到现在，画质一直很稳，字幕也没有错漏。官网找剧比别处方便，电视剧免费观看专区分类清楚，不用来回翻。</p>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="mini-avatar" style="background:#d99b2b;">阿</span><b>阿远不加班</b><span>· 观看 1 年</span></div>
+          <p>上班族最需要的就是打开就能看。吉利影院的首页推荐基本没踩过雷，晚班地铁那部短剧很有共鸣，看完还挺治愈。</p>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="mini-avatar" style="background:#3f7d62;">厨</span><b>厨房小赵</b><span>· 创作者粉丝</span></div>
+          <p>陈岭的小馆系列是真的用心，店家都是实拍的，没有摆拍感。看完会想去那家店吃一碗面，这种真实的记录现在很难得。</p>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="mini-avatar" style="background:#8a5a7a;">苏</span><b>苏打水气泡</b><span>· 收藏 46 部</span></div>
+          <p>喜欢旧胶片里的夏天，色调太舒服了。希望官网能多一点这类复古影像，收藏夹已经塞满，每周都来看看有没有更新。</p>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="mini-avatar" style="background:#4a6f9c;">剪</span><b>剪辑新手小周</b><span>· 学习 8 个月</span></div>
+          <p>郑一鸣的教程很干货，讲运镜的时候会配实拍对比，看完能直接用在作业里。唯一建议是希望出个合集方便系统看。</p>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="mini-avatar" style="background:#6b8a4a;">山</span><b>山野拾光</b><span>· 观看 2 年</span></div>
+          <p>户外纪录这块内容质量高，林野的片子节奏慢但不会闷，配乐选得很好。周末在家看一集，像出去走了一趟。</p>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="mini-avatar" style="background:#c9415a;">小</span><b>小满不忙</b><span>· 观看 6 个月</span></div>
+          <p>评价区挺真实的，有人写缺点也有人写优点，不是一片夸。我就是看了短评才决定点开某部剧的，口碑数据有参考价值。</p>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="mini-avatar" style="background:#7d5711;">老</span><b>老电视机</b><span>· 观看 4 年</span></div>
+          <p>用了这么多年，最大的感受是稳定。没有乱七八糟的跳转，电视剧免费观看入口一直很清楚，对年纪大一点的人比较友好。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业动态 + 合作品牌 -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2><small>NEWS · 企业动态</small>官网发布：品牌近况与内容更新</h2>
+          <p class="section-desc">来自吉利影院编辑组与运营团队的公开信息，同步记录平台的持续运营轨迹。</p>
+        </div>
+      </div>
+      <ul class="news-list">
+        <li>
+          <time>2026.11.28</time>
+          <div>
+            <h3>「城市切片」第二季创作者招募正式开启</h3>
+            <p>面向全国征集城市日常纪录提案，入选者将获得拍摄支持与官网展映位，报名通道已开放。</p>
+          </div>
+        </li>
+        <li>
+          <time>2026.11.20</time>
+          <div>
+            <h3>电视剧免费观看专区完成片源质量抽检</h3>
+            <p>本轮共抽检 320 部剧集，完成画面与字幕一致性校验，相关结果已在客服中心公示。</p>
+          </div>
+        </li>
+        <li>
+          <time>2026.11.12</time>
+          <div>
+            <h3>吉利影院与三家独立制作机构达成内容合作</h3>
+            <p>合作将围绕原创短剧与纪录短片展开，首批联合出品内容计划于明年初上线官网。</p>
+          </div>
+        </li>
+        <li>
+          <time>2026.11.03</time>
+          <div>
+            <h3>创作者学院上线「镜头语言」系列课程</h3>
+            <p>由郑一鸣主讲，共十二节，面向所有注册创作者免费开放，支持在线观看与下载讲义。</p>
+          </div>
+        </li>
+      </ul>
+
+      <div class="partners" style="margin-top:26px;">
+        <div class="partner"><b>拾光影像</b>联合出品伙伴</div>
+        <div class="partner"><b>南岸制作</b>原创短剧合作</div>
+        <div class="partner"><b>山野纪录社</b>户外内容共建</div>
+        <div class="partner"><b>小馆文化</b>美食专题支持</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2><small>HELP · 帮助中心</small>常见问题：关于观看、投稿与版权</h2>
+          <p class="section-desc">整理自客服与社区高频提问，如果仍有疑问，可通过页脚联系方式与我们取得联系。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>吉利影院的电视剧免费观看是长期免费的吗？</summary>
+          <p>官网电视剧免费观看专区目前长期开放，具体片源以页面标注为准。我们会持续补充正版高清剧集，部分特别企划内容可能采用限时展映形式，均会在详情页提前说明。</p>
+        </details>
+        <details>
+          <summary>站内剧集是否为高清正版？</summary>
+          <p>站内剧集均经过版权信息核对与画面质量校验，详情页会展示出品方与播出信息。如发现画质或字幕异常，可通过反馈入口提交，我们会在工作日内处理。</p>
+        </details>
+        <details>
+          <summary>如何申请成为吉利影院创作者？</summary>
+          <p>点击页面中的创作者投稿入口填写基本信息与作品链接即可。编辑组会在七个工作日内完成初审，通过后会收到拍摄方向建议与入驻说明。</p>
+        </details>
+        <details>
+          <summary>投稿作品需要满足什么要求？</summary>
+          <p>作品需为原创或拥有完整授权，画面清晰、声音可辨，时长建议三分钟以上。涉及他人肖像与音乐素材的，请提前取得授权，并在投稿时说明来源。</p>
+        </details>
+        <details>
+          <summary>为什么有些剧集显示“更新中”？</summary>
+          <p>“更新中”表示该剧集仍在按计划上线新集数，更新节奏通常在详情页标注。若超过标注时间未更新，可在客服中心提交查询。</p>
+        </details>
+        <details>
+          <summary>可以在多个设备上观看吗？</summary>
+          <p>官网支持主流浏览器与移动端访问，登录同一账号可在不同设备继续观看。为保障播放稳定，建议在网络状况良好的环境下观看高清片源。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 CTA -->
+  <section class="section" id="cta">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你的故事交给吉利影院</h2>
+          <p>无论是一段城市纪录、一间小馆的日常，还是一部完整的原创短剧，我们都愿意为真实的创作留出位置。官网创作者通道长期开放，期待与你一起丰富内容生态。</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-light" type="button" data-open="submit">立即投稿</button>
+          <button class="btn btn-ghost" type="button" data-share>分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <b>吉利影院</b>
+        <p style="margin-top:10px;">吉利影院官方网站 · 版权所有<br>以原创与正版为根基的视频内容平台，持续运营，值得信赖。</p>
+        <p>品牌定位：电视剧免费观看 · 高清正版 · 原创精品<br>企业使命：让好内容被认真看见，让创作者被长期陪伴。</p>
+      </div>
+      <div>
+        <h3>内容频道</h3>
+        <ul>
+          <li><a href="#feature">精选剧集</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#index">图文索引</a></li>
+          <li><a href="#analysis">深度解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于平台</h3>
+        <ul>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>合作邮箱：partner@jili-media.example</li>
+          <li>客服时间：每日 09:00–21:00</li>
+          <li>内容反馈：站内反馈入口</li>
+          <li>投稿咨询：创作者通道</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 吉利影院 官方网站 · 持续运营中 · 正版内容受版权保护</span>
+      <span>信息网络传播视听内容备案号：鲁ICP备2026000000号-1</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p class="sub" id="modalSub"></p>
+    <div id="modalBody"></div>
+    <div class="modal-foot">
+      <button class="btn btn-ghost" type="button" id="modalClose">关闭</button>
+      <button class="btn btn-primary" type="button" id="modalOk">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '×' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* 搜索反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var searchIndex = [
+    '长风渡口 · 剧情长剧',
+    '晚班地铁 · 都市短剧',
+    '小馆春秋 · 美食纪录',
+    '旧胶片里的夏天 · 复古影像',
+    '一集看懂镜头语言 · 教程',
+    '山里来信 · 户外纪录',
+    '城市切片 · 专题企划',
+    '创作者投稿通道'
+  ];
+  function doSearch(){
+    var q = searchInput.value.trim();
+    if(!q){
+      searchHint.textContent = '请输入关键词，例如“长风渡口”“美食”或“教程”。';
+      searchHint.classList.add('show');
+      return;
+    }
+    var hits = searchIndex.filter(function(item){
+      return item.indexOf(q) !== -1;
+    });
+    if(hits.length){
+      searchHint.textContent = '找到 ' + hits.length + ' 条相关内容：' + hits.join('；');
+    }else{
+      searchHint.textContent = '暂未找到与“' + q + '”直接匹配的内容，可尝试剧名、作者名或题材关键词。';
+    }
+    searchHint.classList.add('show');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ doSearch(); }
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var span = likeBtn.querySelector('[data-count]');
+      var cur = parseInt((span.getAttribute('data-count') || '0'), 10);
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        cur -= 1;
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.classList.remove('on');
+      }else{
+        cur += 1;
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.classList.add('on');
+      }
+      span.setAttribute('data-count', cur);
+      span.textContent = cur.toLocaleString('en-US');
+      return;
+    }
+    var favBtn = e.target.closest('[data-fav]');
+    if(favBtn){
+      var on = favBtn.classList.toggle('on');
+      favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      toast(on ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('[data-copy]');
+    if(copyBtn){
+      var text = '吉利影院 · ' + copyBtn.getAttribute('data-copy');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          toast('链接已复制到剪贴板');
+        }).catch(function(){
+          toast('复制失败，请手动选择文本');
+        });
+      }else{
+        toast('当前浏览器暂不支持自动复制');
+      }
+      return;
+    }
+    var shareBtn = e.target.closest('[data-share]');
+    if(shareBtn){
+      openModal('share');
+      return;
+    }
+    var openBtn = e.target.closest('[data-open]');
+    if(openBtn){
+      openModal(openBtn.getAttribute('data-open'), openBtn.getAttribute('data-name'));
+      return;
+    }
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalSub = document.getElementById('modalSub');
+  var modalBody = document.getElementById('modalBody');
+  var modalOk = document.getElementById('modalOk');
+
+  function openModal(type, name){
+    if(type === 'author'){
+      modalTitle.textContent = name + ' · 创作者档案';
+      modalSub.textContent = '吉利影院长期合作创作者，以下为其公开信息摘录。';
+      modalBody.innerHTML = '<p style="font-size:13.5px;color:var(--ink-soft);">擅长领域涵盖原创影像与真实记录，作品在站内保持稳定口碑。创作者本人坚持正版授权与原创表达，参与多项专题企划与社区活动。</p><ul style="font-size:13px;color:var(--ink-soft);padding-left:16px;list-style:disc;"><li>作品持续更新，支持高清观看</li><li>参与官网专题企划与访谈</li><li>开放合作与投稿咨询</li></ul>';
+      modalOk.style.display = 'none';
+    }else if(type === 'share'){
+      modalTitle.textContent = '分享给朋友';
+      modalSub.textContent = '选择你常用的平台，把内容推荐给更多人。';
+      modalBody.innerHTML = '<p style="font-size:13.5px;color:var(--ink-soft);">支持分享至微信、微博、QQ 等平台。也可以使用“复制链接”按钮，把内容发送给好友。</p>';
+      modalOk.style.display = 'none';
+    }else if(type === 'comment'){
+      modalTitle.textContent = '发表你的看法';
+      modalSub.textContent = '真实评价会被优先展示，请文明发言。';
+      modalBody.innerHTML = '<textarea id="commentText" placeholder="写下你对这部作品的具体感受……"></textarea>';
+      modalOk.style.display = '';
+    }else if(type === 'submit'){
+      modalTitle.textContent = '创作者投稿';
+      modalSub.textContent = '填写基本信息，编辑组将在七个工作日内完成初审。';
+      modalBody.innerHTML = '<input id="subName" type="text" placeholder="你的昵称或团队名称" style="margin-bottom:10px;"><input id="subLink" type="text" placeholder="作品链接或题材说明" style="margin-bottom:10px;">';
+      modalOk.style.display = '';
+    }else{
+      modalTitle.textContent = '提示';
+      modalSub.textContent = '';
+      modalBody.innerHTML = '';
+      modalOk.style.display = 'none';
+    }
+    mask.classList.add('show');
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){
+    if(e.target === mask){ closeModal(); }
+  });
+  modalOk.addEventListener('click', function(){
+    if(modalTitle.textContent.indexOf('发表') !== -1){
+      var val = document.getElementById('commentText');
+      if(!val || !val.value.trim()){
+        toast('请先写下评论内容');
+        return;
+      }
+      toast('评论已提交，审核后展示');
+    }else if(modalTitle.textContent.indexOf('投稿') !== -1){
+      var nm = document.getElementById('subName');
+      var lk = document.getElementById('subLink');
+      if(!nm || !nm.value.trim() || !lk || !lk.value.trim()){
+        toast('请填写昵称与作品信息');
+        return;
+      }
+      toast('投稿信息已提交，感谢参与');
+    }
+    closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+</body>
+          </html>
